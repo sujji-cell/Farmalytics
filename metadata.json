@@ -1,0 +1,10 @@
+{
+  "name": "Farmlytics",
+  "description": "Smart agriculture ecosystem connecting farmers, consumers, and wholesalers with AI plant diagnosis, Saathi AI assistant, marketplace, and market analytics.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
